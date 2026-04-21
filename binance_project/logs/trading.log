@@ -1,0 +1,4 @@
+2026-04-21 15:53:32,396 - INFO - [SIMULATION] Market Order: {'orderId': 4781954, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 52651.75}
+2026-04-21 15:53:49,915 - INFO - [SIMULATION] Limit Order: {'orderId': 8728580, 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'price': 60000.0, 'status': 'NEW', 'executedQty': 0, 'avgPrice': None}
+2026-04-21 15:54:03,687 - ERROR - [LIVE] Market Order Failed: APIError(code=-2014): API-key format invalid.
+2026-04-21 15:59:12,202 - INFO - [SIMULATION] Market Order: {'orderId': 8395464, 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'status': 'FILLED', 'executedQty': 0.01, 'avgPrice': 22793.79}
